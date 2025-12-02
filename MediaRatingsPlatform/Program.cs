@@ -6,7 +6,6 @@ listener.Prefixes.Add("http://localhost:8080/");
 listener.Start();
 
 Console.WriteLine("Server läuft auf http://localhost:8080/");
-Console.WriteLine("Drücke ENTER zum Beenden...");
 
 try
 {
@@ -30,8 +29,6 @@ try
         {
             response.StatusCode = 405; // Method Not Allowed
         }
-
-        response.OutputStream.Close();
     }
 }
 catch (HttpListenerException)
